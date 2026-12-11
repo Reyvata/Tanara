@@ -1,13 +1,17 @@
-// Minimal offline app-shell cache (Phase 0). Phase 1 should precache each
-// content pack's lesson JSON + media so play works fully offline.
-const CACHE = "tanara-shell-v1";
-const SHELL = ["/", "/manifest.webmanifest", "/icons/icon.svg"];
+// Tanara service worker.
+// Strategy:
+//  - Page navigations (HTML): NETWORK-FIRST, so new content always shows when
+//    online; fall back to cache only when offline. (A cache-first page is what
+//    made new lessons never appear — never do that for HTML.)
+//  - Static assets (images, JS, CSS): CACHE-FIRST for speed + offline.
+const CACHE = "tanara-shell-v2";
+const OFFLINE_FALLBACK = "/";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((c) => c.addAll(SHELL))
+      .then((c) => c.addAll([OFFLINE_FALLBACK, "/manifest.webmanifest", "/icons/icon-192.png"]))
       .then(() => self.skipWaiting())
   );
 });
@@ -25,6 +29,25 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
+
+  // HTML pages -> network-first
+  if (req.mode === "navigate") {
+    event.respondWith(
+      (async () => {
+        try {
+          const res = await fetch(req);
+          const cache = await caches.open(CACHE);
+          cache.put(OFFLINE_FALLBACK, res.clone()).catch(() => {});
+          return res;
+        } catch {
+          return (await caches.match(req)) || (await caches.match(OFFLINE_FALLBACK)) || Response.error();
+        }
+      })()
+    );
+    return;
+  }
+
+  // Everything else (assets) -> cache-first
   event.respondWith(
     (async () => {
       const cached = await caches.match(req);
@@ -32,12 +55,12 @@ self.addEventListener("fetch", (event) => {
       try {
         const res = await fetch(req);
         if (res.ok && new URL(req.url).origin === self.location.origin) {
-          const c = await caches.open(CACHE);
-          c.put(req, res.clone());
+          const cache = await caches.open(CACHE);
+          cache.put(req, res.clone());
         }
         return res;
       } catch {
-        return (await caches.match("/")) || Response.error();
+        return Response.error();
       }
     })()
   );
