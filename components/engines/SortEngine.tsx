@@ -1,0 +1,80 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import type { Lesson } from "@/packages/schema/lesson";
+import { useLanguage } from "@/components/LanguageProvider";
+import { t } from "@/lib/i18n";
+import { speakWord } from "@/lib/audio";
+import { ItemVisual } from "@/components/ui/ItemVisual";
+
+// Tap-to-pick, tap-a-basket-to-drop. More forgiving for toddlers than drag.
+export function SortEngine({ lesson }: { lesson: Lesson }) {
+  const { lang } = useLanguage();
+  const bins = lesson.engineConfig?.bins ?? [];
+  const [remaining, setRemaining] = useState(lesson.items);
+  const [picked, setPicked] = useState<string | null>(null);
+  const [wrongBin, setWrongBin] = useState<string | null>(null);
+  const didPrompt = useRef(false);
+
+  useEffect(() => {
+    if (didPrompt.current) return;
+    didPrompt.current = true;
+    speakWord(lesson.promptAudio?.[lang], t(lesson.prompt, lang), lang);
+  }, [lang, lesson]);
+
+  const done = remaining.length === 0;
+
+  const dropInto = (binId: string) => {
+    if (!picked) return;
+    const item = remaining.find((i) => i.id === picked);
+    if (!item) return;
+    if (item.binId === binId) {
+      setRemaining((r) => r.filter((i) => i.id !== picked));
+      setPicked(null);
+      const bin = bins.find((b) => b.id === binId);
+      if (bin) speakWord(undefined, t(bin.label, lang), lang);
+    } else {
+      setWrongBin(binId);
+      setTimeout(() => setWrongBin(null), 450);
+    }
+  };
+
+  return (
+    <div className="flex h-full flex-col">
+      <p className="shrink-0 text-center text-2xl font-extrabold text-tanara-blue">
+        {done ? "🎉" : t(lesson.prompt, lang)}
+      </p>
+
+      {/* tray of items to sort */}
+      <div className="flex flex-1 flex-wrap items-center justify-center gap-4 py-3">
+        {remaining.map((item) => (
+          <button
+            key={item.id}
+            onClick={() => setPicked(item.id)}
+            className={`h-24 w-24 rounded-toddler bg-white p-2 shadow-md active:scale-95 ${
+              picked === item.id ? "animate-float ring-4 ring-tanara-sun" : ""
+            }`}
+          >
+            <ItemVisual item={item} lang={lang} size="md" />
+          </button>
+        ))}
+      </div>
+
+      {/* baskets */}
+      <div className="flex shrink-0 justify-center gap-6 pb-2">
+        {bins.map((bin) => (
+          <button
+            key={bin.id}
+            onClick={() => dropInto(bin.id)}
+            className={`flex h-28 w-28 flex-col items-center justify-center rounded-toddler border-4 text-white shadow-inner ${
+              wrongBin === bin.id ? "animate-wiggle" : ""
+            }`}
+            style={{ backgroundColor: bin.color ?? "#cbd5e1", borderColor: "rgba(255,255,255,0.6)" }}
+          >
+            <span className="text-lg font-bold drop-shadow">{t(bin.label, lang)}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}

@@ -104,3 +104,6 @@ export const LessonSchema = z
   );
 
 export type Lesson = z.infer<typeof LessonSchema>;
+export type Item = z.infer<typeof Item>;
+export type Bin = z.infer<typeof Bin>;
+export type EngineConfig = z.infer<typeof EngineConfig>;

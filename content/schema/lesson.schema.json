@@ -91,7 +91,7 @@
       "if": { "properties": { "engine": { "const": "match" } } },
       "then": {
         "properties": {
-          "engineConfig": { "required": ["correctItemIds"] }
+          "engineConfig": { "type": "object", "required": ["correctItemIds"] }
         },
         "required": ["engineConfig"]
       }
@@ -100,7 +100,7 @@
       "if": { "properties": { "engine": { "const": "sort" } } },
       "then": {
         "properties": {
-          "engineConfig": { "required": ["bins"] }
+          "engineConfig": { "type": "object", "required": ["bins"] }
         },
         "required": ["engineConfig"]
       }
