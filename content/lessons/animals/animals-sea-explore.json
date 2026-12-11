@@ -1,0 +1,19 @@
+{
+  "id": "animals-sea-explore",
+  "domain": "animals",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 4,
+  "status": "published",
+  "title": { "en": "In the Sea", "id": "Di Laut" },
+  "prompt": { "en": "Tap the sea animals!", "id": "Ketuk hewan lautnya!" },
+  "promptAudio": { "en": "animals/prompt_sea_en.mp3", "id": "animals/prompt_sea_id.mp3" },
+  "items": [
+    { "id": "fish", "image": "animals/fish.webp", "label": { "en": "Fish", "id": "Ikan" }, "voice": { "en": "animals/voice/fish_en.mp3", "id": "animals/voice/fish_id.mp3" } },
+    { "id": "whale", "image": "animals/whale.webp", "label": { "en": "Whale", "id": "Paus" }, "voice": { "en": "animals/voice/whale_en.mp3", "id": "animals/voice/whale_id.mp3" } },
+    { "id": "dolphin", "image": "animals/dolphin.webp", "label": { "en": "Dolphin", "id": "Lumba-lumba" }, "voice": { "en": "animals/voice/dolphin_en.mp3", "id": "animals/voice/dolphin_id.mp3" } },
+    { "id": "crab", "image": "animals/crab.webp", "label": { "en": "Crab", "id": "Kepiting" }, "voice": { "en": "animals/voice/crab_en.mp3", "id": "animals/voice/crab_id.mp3" } },
+    { "id": "octopus", "image": "animals/octopus.webp", "label": { "en": "Octopus", "id": "Gurita" }, "voice": { "en": "animals/voice/octopus_en.mp3", "id": "animals/voice/octopus_id.mp3" } },
+    { "id": "turtle", "image": "animals/turtle.webp", "label": { "en": "Turtle", "id": "Kura-kura" }, "voice": { "en": "animals/voice/turtle_en.mp3", "id": "animals/voice/turtle_id.mp3" } }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "animals-pets-explore",
+  "domain": "animals",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 3,
+  "status": "published",
+  "title": { "en": "Pets at Home", "id": "Hewan Peliharaan" },
+  "prompt": { "en": "Tap the pets!", "id": "Ketuk hewan peliharaannya!" },
+  "promptAudio": { "en": "animals/prompt_pets_en.mp3", "id": "animals/prompt_pets_id.mp3" },
+  "items": [
+    { "id": "dog", "image": "animals/dog.webp", "sound": "animals/sfx/dog_woof.mp3", "label": { "en": "Dog", "id": "Anjing" }, "voice": { "en": "animals/voice/dog_en.mp3", "id": "animals/voice/dog_id.mp3" } },
+    { "id": "cat", "image": "animals/cat.webp", "sound": "animals/sfx/cat_meow.mp3", "label": { "en": "Cat", "id": "Kucing" }, "voice": { "en": "animals/voice/cat_en.mp3", "id": "animals/voice/cat_id.mp3" } },
+    { "id": "rabbit", "image": "animals/rabbit.webp", "label": { "en": "Rabbit", "id": "Kelinci" }, "voice": { "en": "animals/voice/rabbit_en.mp3", "id": "animals/voice/rabbit_id.mp3" } },
+    { "id": "bird", "image": "animals/bird.webp", "label": { "en": "Bird", "id": "Burung" }, "voice": { "en": "animals/voice/bird_en.mp3", "id": "animals/voice/bird_id.mp3" } },
+    { "id": "fish", "image": "animals/fish.webp", "label": { "en": "Fish", "id": "Ikan" }, "voice": { "en": "animals/voice/fish_en.mp3", "id": "animals/voice/fish_id.mp3" } },
+    { "id": "hamster", "image": "animals/hamster.webp", "label": { "en": "Hamster", "id": "Hamster" }, "voice": { "en": "animals/voice/hamster_en.mp3", "id": "animals/voice/hamster_id.mp3" } }
+  ]
+}

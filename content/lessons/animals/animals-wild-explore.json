@@ -1,0 +1,19 @@
+{
+  "id": "animals-wild-explore",
+  "domain": "animals",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 2,
+  "status": "published",
+  "title": { "en": "Wild Animals", "id": "Hewan Liar" },
+  "prompt": { "en": "Tap the wild animals!", "id": "Ketuk hewan liarnya!" },
+  "promptAudio": { "en": "animals/prompt_wild_en.mp3", "id": "animals/prompt_wild_id.mp3" },
+  "items": [
+    { "id": "lion", "image": "animals/lion.webp", "label": { "en": "Lion", "id": "Singa" }, "voice": { "en": "animals/voice/lion_en.mp3", "id": "animals/voice/lion_id.mp3" } },
+    { "id": "elephant", "image": "animals/elephant.webp", "label": { "en": "Elephant", "id": "Gajah" }, "voice": { "en": "animals/voice/elephant_en.mp3", "id": "animals/voice/elephant_id.mp3" } },
+    { "id": "giraffe", "image": "animals/giraffe.webp", "label": { "en": "Giraffe", "id": "Jerapah" }, "voice": { "en": "animals/voice/giraffe_en.mp3", "id": "animals/voice/giraffe_id.mp3" } },
+    { "id": "monkey", "image": "animals/monkey.webp", "label": { "en": "Monkey", "id": "Monyet" }, "voice": { "en": "animals/voice/monkey_en.mp3", "id": "animals/voice/monkey_id.mp3" } },
+    { "id": "zebra", "image": "animals/zebra.webp", "label": { "en": "Zebra", "id": "Zebra" }, "voice": { "en": "animals/voice/zebra_en.mp3", "id": "animals/voice/zebra_id.mp3" } },
+    { "id": "tiger", "image": "animals/tiger.webp", "label": { "en": "Tiger", "id": "Harimau" }, "voice": { "en": "animals/voice/tiger_en.mp3", "id": "animals/voice/tiger_id.mp3" } }
+  ]
+}
