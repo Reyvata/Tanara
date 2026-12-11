@@ -1,0 +1,41 @@
+{
+  "id": "colors-basic-explore",
+  "domain": "colors",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Happy Colors", "id": "Warna Ceria" },
+  "prompt": { "en": "Tap the colors!", "id": "Ketuk warnanya!" },
+  "promptAudio": { "en": "colors/prompt_colors_en.mp3", "id": "colors/prompt_colors_id.mp3" },
+  "items": [
+    {
+      "id": "red",
+      "image": "colors/blob_red.webp",
+      "color": "#E63946",
+      "label": { "en": "Red", "id": "Merah" },
+      "voice": { "en": "colors/voice/red_en.mp3", "id": "colors/voice/red_id.mp3" }
+    },
+    {
+      "id": "blue",
+      "image": "colors/blob_blue.webp",
+      "color": "#1D71B8",
+      "label": { "en": "Blue", "id": "Biru" },
+      "voice": { "en": "colors/voice/blue_en.mp3", "id": "colors/voice/blue_id.mp3" }
+    },
+    {
+      "id": "yellow",
+      "image": "colors/blob_yellow.webp",
+      "color": "#FFC300",
+      "label": { "en": "Yellow", "id": "Kuning" },
+      "voice": { "en": "colors/voice/yellow_en.mp3", "id": "colors/voice/yellow_id.mp3" }
+    },
+    {
+      "id": "green",
+      "image": "colors/blob_green.webp",
+      "color": "#2A9D8F",
+      "label": { "en": "Green", "id": "Hijau" },
+      "voice": { "en": "colors/voice/green_en.mp3", "id": "colors/voice/green_id.mp3" }
+    }
+  ]
+}

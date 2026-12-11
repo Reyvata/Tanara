@@ -1,0 +1,55 @@
+{
+  "id": "animals-farm-explore",
+  "domain": "animals",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "The Farm", "id": "Peternakan" },
+  "prompt": { "en": "Tap the animals!", "id": "Ketuk hewannya!" },
+  "promptAudio": { "en": "animals/prompt_farm_en.mp3", "id": "animals/prompt_farm_id.mp3" },
+  "items": [
+    {
+      "id": "cow",
+      "image": "animals/cow.webp",
+      "sound": "animals/sfx/cow_moo.mp3",
+      "label": { "en": "Cow", "id": "Sapi" },
+      "voice": { "en": "animals/voice/cow_en.mp3", "id": "animals/voice/cow_id.mp3" }
+    },
+    {
+      "id": "sheep",
+      "image": "animals/sheep.webp",
+      "sound": "animals/sfx/sheep_baa.mp3",
+      "label": { "en": "Sheep", "id": "Domba" },
+      "voice": { "en": "animals/voice/sheep_en.mp3", "id": "animals/voice/sheep_id.mp3" }
+    },
+    {
+      "id": "duck",
+      "image": "animals/duck.webp",
+      "sound": "animals/sfx/duck_quack.mp3",
+      "label": { "en": "Duck", "id": "Bebek" },
+      "voice": { "en": "animals/voice/duck_en.mp3", "id": "animals/voice/duck_id.mp3" }
+    },
+    {
+      "id": "cat",
+      "image": "animals/cat.webp",
+      "sound": "animals/sfx/cat_meow.mp3",
+      "label": { "en": "Cat", "id": "Kucing" },
+      "voice": { "en": "animals/voice/cat_en.mp3", "id": "animals/voice/cat_id.mp3" }
+    },
+    {
+      "id": "dog",
+      "image": "animals/dog.webp",
+      "sound": "animals/sfx/dog_woof.mp3",
+      "label": { "en": "Dog", "id": "Anjing" },
+      "voice": { "en": "animals/voice/dog_en.mp3", "id": "animals/voice/dog_id.mp3" }
+    },
+    {
+      "id": "horse",
+      "image": "animals/horse.webp",
+      "sound": "animals/sfx/horse_neigh.mp3",
+      "label": { "en": "Horse", "id": "Kuda" },
+      "voice": { "en": "animals/voice/horse_en.mp3", "id": "animals/voice/horse_id.mp3" }
+    }
+  ]
+}

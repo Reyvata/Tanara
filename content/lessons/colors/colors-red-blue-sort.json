@@ -1,0 +1,55 @@
+{
+  "id": "colors-red-blue-sort",
+  "domain": "colors",
+  "engine": "sort",
+  "minAgeMonths": 30,
+  "order": 1,
+  "status": "published",
+  "title": { "en": "Red & Blue Baskets", "id": "Keranjang Merah & Biru" },
+  "prompt": { "en": "Put each ball in the right basket!", "id": "Masukkan bola ke keranjang yang tepat!" },
+  "promptAudio": { "en": "colors/prompt_sort_en.mp3", "id": "colors/prompt_sort_id.mp3" },
+  "items": [
+    {
+      "id": "ball-red-1",
+      "image": "colors/ball_red.webp",
+      "color": "#E63946",
+      "label": { "en": "Red ball", "id": "Bola merah" },
+      "binId": "basket-red"
+    },
+    {
+      "id": "ball-blue-1",
+      "image": "colors/ball_blue.webp",
+      "color": "#1D71B8",
+      "label": { "en": "Blue ball", "id": "Bola biru" },
+      "binId": "basket-blue"
+    },
+    {
+      "id": "ball-red-2",
+      "image": "colors/ball_red.webp",
+      "color": "#E63946",
+      "label": { "en": "Red ball", "id": "Bola merah" },
+      "binId": "basket-red"
+    },
+    {
+      "id": "ball-blue-2",
+      "image": "colors/ball_blue.webp",
+      "color": "#1D71B8",
+      "label": { "en": "Blue ball", "id": "Bola biru" },
+      "binId": "basket-blue"
+    }
+  ],
+  "engineConfig": {
+    "bins": [
+      {
+        "id": "basket-red",
+        "color": "#E63946",
+        "label": { "en": "Red", "id": "Merah" }
+      },
+      {
+        "id": "basket-blue",
+        "color": "#1D71B8",
+        "label": { "en": "Blue", "id": "Biru" }
+      }
+    ]
+  }
+}

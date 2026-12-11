@@ -1,0 +1,34 @@
+{
+  "domains": [
+    {
+      "id": "animals",
+      "order": 0,
+      "icon": "animals.webp",
+      "name": { "en": "Animals & Sounds", "id": "Hewan & Suara" }
+    },
+    {
+      "id": "colors",
+      "order": 1,
+      "icon": "colors.webp",
+      "name": { "en": "Colors", "id": "Warna" }
+    },
+    {
+      "id": "shapes",
+      "order": 2,
+      "icon": "shapes.webp",
+      "name": { "en": "Shapes", "id": "Bentuk" }
+    },
+    {
+      "id": "numbers",
+      "order": 3,
+      "icon": "numbers.webp",
+      "name": { "en": "Numbers", "id": "Angka" }
+    },
+    {
+      "id": "alphabet",
+      "order": 4,
+      "icon": "alphabet.webp",
+      "name": { "en": "Alphabet", "id": "Huruf" }
+    }
+  ]
+}

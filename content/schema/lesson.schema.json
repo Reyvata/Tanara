@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tanara.app/schemas/lesson.schema.json",
+  "title": "Tanara Lesson",
+  "description": "A single toddler activity. Content is data, not code: an expert can author a lesson by editing this JSON. One lesson teaches ONE concept with ONE engine.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "domain", "engine", "minAgeMonths", "title", "status", "items"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique, stable, lowercase kebab-case id. Never reuse or change once published.",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "domain": {
+      "type": "string",
+      "description": "Learning domain this lesson belongs to.",
+      "enum": ["animals", "colors", "shapes", "numbers", "alphabet", "words"]
+    },
+    "engine": {
+      "type": "string",
+      "description": "Interaction engine that renders this lesson.",
+      "enum": ["explore", "match", "sort", "count", "trace", "story"]
+    },
+    "minAgeMonths": {
+      "type": "integer",
+      "description": "Youngest age (in months) this lesson is appropriate for.",
+      "minimum": 12,
+      "maximum": 36
+    },
+    "order": {
+      "type": "integer",
+      "description": "Display order within the domain. Lower shows first.",
+      "minimum": 0,
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "description": "Publishing state. Only 'published' is shown to children.",
+      "enum": ["draft", "published"]
+    },
+    "title": {
+      "$ref": "#/$defs/i18nText",
+      "description": "Lesson title, shown only in the grown-up zone."
+    },
+    "prompt": {
+      "$ref": "#/$defs/i18nText",
+      "description": "Spoken instruction auto-played on entering the screen, e.g. 'Tap the animals!'. Required for match/sort/count engines."
+    },
+    "promptAudio": {
+      "$ref": "#/$defs/i18nAudio",
+      "description": "Recorded human narration of `prompt`, one file per language. Preferred over TTS."
+    },
+    "items": {
+      "type": "array",
+      "description": "The objects shown on screen.",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/item" }
+    },
+    "engineConfig": {
+      "type": "object",
+      "description": "Engine-specific settings. See each engine's required keys below.",
+      "additionalProperties": true,
+      "properties": {
+        "correctItemIds": {
+          "type": "array",
+          "description": "match: ids of items that are a correct answer to `prompt`.",
+          "items": { "type": "string" }
+        },
+        "bins": {
+          "type": "array",
+          "description": "sort: the containers items are dropped into.",
+          "items": { "$ref": "#/$defs/bin" }
+        },
+        "countUpTo": {
+          "type": "integer",
+          "description": "count: highest number to count to in this lesson.",
+          "minimum": 1,
+          "maximum": 10
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "engine": { "enum": ["match", "sort", "count"] } } },
+      "then": { "required": ["prompt"] }
+    },
+    {
+      "if": { "properties": { "engine": { "const": "match" } } },
+      "then": {
+        "properties": {
+          "engineConfig": { "required": ["correctItemIds"] }
+        },
+        "required": ["engineConfig"]
+      }
+    },
+    {
+      "if": { "properties": { "engine": { "const": "sort" } } },
+      "then": {
+        "properties": {
+          "engineConfig": { "required": ["bins"] }
+        },
+        "required": ["engineConfig"]
+      }
+    }
+  ],
+  "$defs": {
+    "i18nText": {
+      "type": "object",
+      "description": "Localized string. 'en' is required as the fallback; add any language code (id, jv, su, ...).",
+      "additionalProperties": false,
+      "required": ["en"],
+      "patternProperties": {
+        "^[a-z]{2}(-[A-Z]{2})?$": { "type": "string", "minLength": 1 }
+      }
+    },
+    "i18nAudio": {
+      "type": "object",
+      "description": "Localized audio-file path. 'en' required; add any language code.",
+      "additionalProperties": false,
+      "required": ["en"],
+      "patternProperties": {
+        "^[a-z]{2}(-[A-Z]{2})?$": {
+          "type": "string",
+          "pattern": "\\.(mp3|ogg|m4a)$"
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "image", "label"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique within this lesson.",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "image": {
+          "type": "string",
+          "description": "Asset path, relative to the content pack. Prefer WebP.",
+          "pattern": "\\.(webp|png|svg)$"
+        },
+        "sound": {
+          "type": "string",
+          "description": "Effect/animal sound played on tap (not speech). Optional.",
+          "pattern": "\\.(mp3|ogg|m4a)$"
+        },
+        "label": {
+          "$ref": "#/$defs/i18nText",
+          "description": "The word shown and taught, e.g. 'Cow'."
+        },
+        "voice": {
+          "$ref": "#/$defs/i18nAudio",
+          "description": "Recorded human narration of `label` per language."
+        },
+        "color": {
+          "type": "string",
+          "description": "Hex color, used by the colors domain and for themed backgrounds.",
+          "pattern": "^#([0-9a-fA-F]{6})$"
+        },
+        "binId": {
+          "type": "string",
+          "description": "sort: which bin this item belongs in (must match an engineConfig.bins id)."
+        }
+      }
+    },
+    "bin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "label": { "$ref": "#/$defs/i18nText" },
+        "color": { "type": "string", "pattern": "^#([0-9a-fA-F]{6})$" }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "animals-farm-match",
+  "domain": "animals",
+  "engine": "match",
+  "minAgeMonths": 24,
+  "order": 1,
+  "status": "published",
+  "title": { "en": "Find the Cow", "id": "Temukan Sapi" },
+  "prompt": { "en": "Where is the cow?", "id": "Di mana sapinya?" },
+  "promptAudio": { "en": "animals/prompt_find_cow_en.mp3", "id": "animals/prompt_find_cow_id.mp3" },
+  "items": [
+    {
+      "id": "cow",
+      "image": "animals/cow.webp",
+      "sound": "animals/sfx/cow_moo.mp3",
+      "label": { "en": "Cow", "id": "Sapi" },
+      "voice": { "en": "animals/voice/cow_en.mp3", "id": "animals/voice/cow_id.mp3" }
+    },
+    {
+      "id": "duck",
+      "image": "animals/duck.webp",
+      "sound": "animals/sfx/duck_quack.mp3",
+      "label": { "en": "Duck", "id": "Bebek" },
+      "voice": { "en": "animals/voice/duck_en.mp3", "id": "animals/voice/duck_id.mp3" }
+    },
+    {
+      "id": "cat",
+      "image": "animals/cat.webp",
+      "sound": "animals/sfx/cat_meow.mp3",
+      "label": { "en": "Cat", "id": "Kucing" },
+      "voice": { "en": "animals/voice/cat_en.mp3", "id": "animals/voice/cat_id.mp3" }
+    }
+  ],
+  "engineConfig": {
+    "correctItemIds": ["cow"]
+  }
+}
