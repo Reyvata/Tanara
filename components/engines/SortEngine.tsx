@@ -41,9 +41,11 @@ export function SortEngine({ lesson }: { lesson: Lesson }) {
 
   return (
     <div className="flex h-full flex-col">
-      <p className="shrink-0 text-center text-2xl font-extrabold text-tanara-blue">
-        {done ? "🎉" : t(lesson.prompt, lang)}
-      </p>
+      <div className="shrink-0 text-center">
+        <p className="inline-block rounded-full bg-white/80 px-6 py-2 text-2xl font-bold text-tanara-blue shadow">
+          {done ? "🎉" : t(lesson.prompt, lang)}
+        </p>
+      </div>
 
       {/* tray of items to sort */}
       <div className="flex flex-1 flex-wrap items-center justify-center gap-4 py-3">
@@ -51,7 +53,7 @@ export function SortEngine({ lesson }: { lesson: Lesson }) {
           <button
             key={item.id}
             onClick={() => setPicked(item.id)}
-            className={`h-24 w-24 rounded-toddler bg-white p-2 shadow-md active:scale-95 ${
+            className={`card card-press h-24 w-24 p-2 ${
               picked === item.id ? "animate-float ring-4 ring-tanara-sun" : ""
             }`}
           >

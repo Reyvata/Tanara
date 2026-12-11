@@ -31,11 +31,16 @@ export function ExploreEngine({ lesson }: { lesson: Lesson }) {
 
   return (
     <div className="flex h-full flex-col">
-      <div className="h-20 shrink-0 text-center">
-        {active && (
-          <span key={active.id} className="inline-block animate-pop text-4xl font-extrabold text-tanara-blue">
+      <div className="flex h-20 shrink-0 items-center justify-center text-center">
+        {active ? (
+          <span
+            key={active.id}
+            className="inline-block animate-pop rounded-full bg-white/80 px-6 py-2 text-4xl font-bold text-tanara-blue shadow"
+          >
             {t(active.label, lang)}
           </span>
+        ) : (
+          <span className="text-xl font-semibold text-slate-400">{t(lesson.prompt, lang)}</span>
         )}
       </div>
       <div className="grid flex-1 grid-cols-2 gap-4 sm:grid-cols-3">
@@ -43,7 +48,7 @@ export function ExploreEngine({ lesson }: { lesson: Lesson }) {
           <button
             key={item.id}
             onClick={() => tap(item.id)}
-            className={`flex items-center justify-center rounded-toddler bg-white p-3 shadow-md active:scale-95 ${
+            className={`card card-press flex items-center justify-center p-3 ${
               activeId === item.id ? "animate-pop ring-4 ring-tanara-sun" : ""
             }`}
           >

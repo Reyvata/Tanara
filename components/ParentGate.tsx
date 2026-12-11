@@ -29,8 +29,8 @@ export function ParentGate({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-6">
-      <div className="w-full max-w-sm rounded-toddler bg-white p-7 shadow-xl">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-6 backdrop-blur-sm">
+      <div className="card w-full max-w-sm p-7">
         <h2 className="text-xl font-bold text-slate-800">Grown-ups only</h2>
         <p className="mt-1 text-sm text-slate-500">
           Please solve this to continue.

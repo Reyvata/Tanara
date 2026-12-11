@@ -2,17 +2,54 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --font-fredoka: "Fredoka", ui-rounded, system-ui, sans-serif;
+}
+
 html,
 body {
   height: 100%;
 }
 
 body {
-  @apply bg-tanara-sky text-slate-800;
+  font-family: var(--font-fredoka);
+  color: #334155;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;
   touch-action: manipulation; /* kill double-tap zoom for little fingers */
   user-select: none;
+  background:
+    radial-gradient(1200px 600px at 15% -10%, #fef3c7 0%, transparent 55%),
+    radial-gradient(1000px 500px at 110% 10%, #cffafe 0%, transparent 50%),
+    linear-gradient(180deg, #eef6ff 0%, #f6f0ff 100%);
+  background-attachment: fixed;
+}
+
+@layer components {
+  /* soft, playful card */
+  .card {
+    @apply rounded-[1.75rem] bg-white/90 backdrop-blur-sm;
+    box-shadow: 0 10px 25px -8px rgba(29, 113, 184, 0.25), 0 2px 6px rgba(0, 0, 0, 0.04);
+  }
+  .card-press {
+    @apply transition-transform duration-150 active:scale-95;
+  }
+  /* glossy color blob for the colors domain */
+  .blob {
+    position: relative;
+    overflow: hidden;
+  }
+  .blob::after {
+    content: "";
+    position: absolute;
+    top: 10%;
+    left: 15%;
+    width: 45%;
+    height: 35%;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.55);
+    filter: blur(2px);
+  }
 }
 
 /* Respect families who turn motion down. */

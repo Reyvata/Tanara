@@ -16,7 +16,7 @@ export function GrownupDashboard() {
         </Link>
       </div>
 
-      <section className="mb-6 rounded-2xl bg-white p-5 shadow">
+      <section className="mb-6 card p-5">
         <h2 className="mb-3 font-semibold text-slate-700">Language</h2>
         <div className="flex gap-3">
           {LANGUAGES.map((l) => (
@@ -33,7 +33,7 @@ export function GrownupDashboard() {
         </div>
       </section>
 
-      <section className="mb-6 rounded-2xl bg-white p-5 shadow">
+      <section className="mb-6 card p-5">
         <h2 className="mb-2 font-semibold text-slate-700">Screen time</h2>
         <p className="text-sm text-slate-500">
           Tanara is designed for short, shared play. We recommend about 15 minutes a day, together
@@ -41,7 +41,7 @@ export function GrownupDashboard() {
         </p>
       </section>
 
-      <section className="rounded-2xl bg-white p-5 shadow">
+      <section className="card p-5">
         <h2 className="mb-2 font-semibold text-slate-700">About</h2>
         <p className="text-sm text-slate-500">
           No ads. No tracking. We collect no personal data about your child. See the project

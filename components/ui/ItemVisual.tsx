@@ -1,12 +1,15 @@
 "use client";
 
+import { useState } from "react";
 import type { Item } from "@/packages/schema/lesson";
 import { emojiFor } from "@/lib/placeholder";
 import { t } from "@/lib/i18n";
 
-// Renders a single lesson item. Phase-0: a color blob (colors domain) or a big
-// emoji/letter (everything else). Swap to <img src={ASSET_BASE + item.image} />
-// once real art exists.
+const ASSET_BASE = process.env.NEXT_PUBLIC_ASSET_BASE || "/assets/";
+
+// Renders a single lesson item:
+//  - colors domain  -> glossy gradient blob (crisper than any image)
+//  - everything else -> the real artwork; if it 404s, fall back to emoji/letter
 export function ItemVisual({
   item,
   lang,
@@ -16,19 +19,46 @@ export function ItemVisual({
   lang: string;
   size?: "lg" | "md";
 }) {
-  const dim = size === "lg" ? "text-7xl sm:text-8xl" : "text-5xl";
+  const [imgFailed, setImgFailed] = useState(false);
+  const label = t(item.label, lang);
+
   if (item.color) {
     return (
       <div
-        className="h-full w-full rounded-full shadow-inner"
-        style={{ backgroundColor: item.color }}
-        aria-label={t(item.label, lang)}
+        className="blob h-full w-full rounded-full shadow-inner"
+        style={{
+          background: `radial-gradient(circle at 35% 30%, ${lighten(item.color)} 0%, ${item.color} 70%)`,
+        }}
+        aria-label={label}
       />
     );
   }
+
+  if (!imgFailed) {
+    return (
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
+        src={ASSET_BASE + item.image}
+        alt={label}
+        draggable={false}
+        onError={() => setImgFailed(true)}
+        className="h-full w-full select-none object-contain"
+      />
+    );
+  }
+
+  const dim = size === "lg" ? "text-6xl sm:text-7xl" : "text-5xl";
   return (
-    <div className={`flex h-full w-full items-center justify-center ${dim}`} aria-label={t(item.label, lang)}>
-      <span>{emojiFor(item.id, t(item.label, lang))}</span>
+    <div className={`flex h-full w-full items-center justify-center ${dim}`} aria-label={label}>
+      <span>{emojiFor(item.id, label)}</span>
     </div>
   );
+}
+
+function lighten(hex: string): string {
+  const n = parseInt(hex.slice(1), 16);
+  const r = Math.min(255, ((n >> 16) & 255) + 70);
+  const g = Math.min(255, ((n >> 8) & 255) + 70);
+  const b = Math.min(255, (n & 255) + 70);
+  return `rgb(${r},${g},${b})`;
 }

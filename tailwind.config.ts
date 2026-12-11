@@ -4,6 +4,9 @@ export default {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["var(--font-fredoka)", "ui-rounded", "system-ui", "sans-serif"],
+      },
       colors: {
         tanara: {
           sky: "#E6F4FF",

@@ -41,7 +41,9 @@ export function MatchEngine({ lesson }: { lesson: Lesson }) {
   return (
     <div className="flex h-full flex-col">
       <div className="shrink-0 text-center">
-        <p className="text-3xl font-extrabold text-tanara-blue">{t(lesson.prompt, lang)}</p>
+        <p className="inline-block rounded-full bg-white/80 px-6 py-2 text-3xl font-bold text-tanara-blue shadow">
+          {t(lesson.prompt, lang)}
+        </p>
         {done && <p className="mt-2 animate-pop text-5xl">🎉</p>}
       </div>
       <div className="flex flex-1 flex-wrap items-center justify-center gap-5">
@@ -49,7 +51,7 @@ export function MatchEngine({ lesson }: { lesson: Lesson }) {
           <button
             key={item.id}
             onClick={() => tap(item.id)}
-            className={`h-32 w-32 rounded-toddler bg-white p-3 shadow-md active:scale-95 sm:h-40 sm:w-40 ${
+            className={`card card-press h-32 w-32 p-3 sm:h-40 sm:w-40 ${
               wrongId === item.id ? "animate-wiggle" : ""
             } ${done && correct.has(item.id) ? "animate-pop ring-4 ring-tanara-grass" : ""} ${
               done && !correct.has(item.id) ? "opacity-40" : ""
