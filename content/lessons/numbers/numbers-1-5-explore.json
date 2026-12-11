@@ -1,0 +1,43 @@
+{
+  "id": "numbers-1-5-explore",
+  "domain": "numbers",
+  "engine": "explore",
+  "minAgeMonths": 24,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Count 1 to 5", "id": "Hitung 1 sampai 5" },
+  "prompt": { "en": "Tap the numbers!", "id": "Ketuk angkanya!" },
+  "promptAudio": { "en": "numbers/prompt_numbers_en.mp3", "id": "numbers/prompt_numbers_id.mp3" },
+  "items": [
+    {
+      "id": "one",
+      "image": "numbers/one.webp",
+      "label": { "en": "One", "id": "Satu" },
+      "voice": { "en": "numbers/voice/one_en.mp3", "id": "numbers/voice/one_id.mp3" }
+    },
+    {
+      "id": "two",
+      "image": "numbers/two.webp",
+      "label": { "en": "Two", "id": "Dua" },
+      "voice": { "en": "numbers/voice/two_en.mp3", "id": "numbers/voice/two_id.mp3" }
+    },
+    {
+      "id": "three",
+      "image": "numbers/three.webp",
+      "label": { "en": "Three", "id": "Tiga" },
+      "voice": { "en": "numbers/voice/three_en.mp3", "id": "numbers/voice/three_id.mp3" }
+    },
+    {
+      "id": "four",
+      "image": "numbers/four.webp",
+      "label": { "en": "Four", "id": "Empat" },
+      "voice": { "en": "numbers/voice/four_en.mp3", "id": "numbers/voice/four_id.mp3" }
+    },
+    {
+      "id": "five",
+      "image": "numbers/five.webp",
+      "label": { "en": "Five", "id": "Lima" },
+      "voice": { "en": "numbers/voice/five_en.mp3", "id": "numbers/voice/five_id.mp3" }
+    }
+  ]
+}

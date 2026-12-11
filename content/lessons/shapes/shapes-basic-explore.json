@@ -1,0 +1,43 @@
+{
+  "id": "shapes-basic-explore",
+  "domain": "shapes",
+  "engine": "explore",
+  "minAgeMonths": 24,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Fun Shapes", "id": "Bentuk Seru" },
+  "prompt": { "en": "Tap the shapes!", "id": "Ketuk bentuknya!" },
+  "promptAudio": { "en": "shapes/prompt_shapes_en.mp3", "id": "shapes/prompt_shapes_id.mp3" },
+  "items": [
+    {
+      "id": "circle",
+      "image": "shapes/circle.webp",
+      "label": { "en": "Circle", "id": "Lingkaran" },
+      "voice": { "en": "shapes/voice/circle_en.mp3", "id": "shapes/voice/circle_id.mp3" }
+    },
+    {
+      "id": "square",
+      "image": "shapes/square.webp",
+      "label": { "en": "Square", "id": "Persegi" },
+      "voice": { "en": "shapes/voice/square_en.mp3", "id": "shapes/voice/square_id.mp3" }
+    },
+    {
+      "id": "triangle",
+      "image": "shapes/triangle.webp",
+      "label": { "en": "Triangle", "id": "Segitiga" },
+      "voice": { "en": "shapes/voice/triangle_en.mp3", "id": "shapes/voice/triangle_id.mp3" }
+    },
+    {
+      "id": "star",
+      "image": "shapes/star.webp",
+      "label": { "en": "Star", "id": "Bintang" },
+      "voice": { "en": "shapes/voice/star_en.mp3", "id": "shapes/voice/star_id.mp3" }
+    },
+    {
+      "id": "heart",
+      "image": "shapes/heart.webp",
+      "label": { "en": "Heart", "id": "Hati" },
+      "voice": { "en": "shapes/voice/heart_en.mp3", "id": "shapes/voice/heart_id.mp3" }
+    }
+  ]
+}

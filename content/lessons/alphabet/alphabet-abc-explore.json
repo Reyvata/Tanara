@@ -1,0 +1,49 @@
+{
+  "id": "alphabet-abc-explore",
+  "domain": "alphabet",
+  "engine": "explore",
+  "minAgeMonths": 30,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "ABC Friends", "id": "Teman ABC" },
+  "prompt": { "en": "Tap the letters!", "id": "Ketuk hurufnya!" },
+  "promptAudio": { "en": "alphabet/prompt_letters_en.mp3", "id": "alphabet/prompt_letters_id.mp3" },
+  "items": [
+    {
+      "id": "a",
+      "image": "alphabet/a.webp",
+      "label": { "en": "A", "id": "A" },
+      "voice": { "en": "alphabet/voice/a_en.mp3", "id": "alphabet/voice/a_id.mp3" }
+    },
+    {
+      "id": "b",
+      "image": "alphabet/b.webp",
+      "label": { "en": "B", "id": "B" },
+      "voice": { "en": "alphabet/voice/b_en.mp3", "id": "alphabet/voice/b_id.mp3" }
+    },
+    {
+      "id": "c",
+      "image": "alphabet/c.webp",
+      "label": { "en": "C", "id": "C" },
+      "voice": { "en": "alphabet/voice/c_en.mp3", "id": "alphabet/voice/c_id.mp3" }
+    },
+    {
+      "id": "d",
+      "image": "alphabet/d.webp",
+      "label": { "en": "D", "id": "D" },
+      "voice": { "en": "alphabet/voice/d_en.mp3", "id": "alphabet/voice/d_id.mp3" }
+    },
+    {
+      "id": "e",
+      "image": "alphabet/e.webp",
+      "label": { "en": "E", "id": "E" },
+      "voice": { "en": "alphabet/voice/e_en.mp3", "id": "alphabet/voice/e_id.mp3" }
+    },
+    {
+      "id": "f",
+      "image": "alphabet/f.webp",
+      "label": { "en": "F", "id": "F" },
+      "voice": { "en": "alphabet/voice/f_en.mp3", "id": "alphabet/voice/f_id.mp3" }
+    }
+  ]
+}
