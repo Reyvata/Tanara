@@ -43,6 +43,25 @@ export function speakWord(
   speak(text, lang, cb);
 }
 
+// Pick a concrete voice for the language, falling back so iOS never goes
+// silent just because the exact locale voice is missing.
+function pickVoice(lang: string): SpeechSynthesisVoice | null {
+  try {
+    const voices = window.speechSynthesis.getVoices();
+    if (!voices.length) return null;
+    const want = lang === "id" ? "id" : "en";
+    return (
+      voices.find((v) => v.lang?.toLowerCase().startsWith(want)) ||
+      voices.find((v) => v.lang?.toLowerCase().startsWith("en")) ||
+      voices.find((v) => v.default) ||
+      voices[0] ||
+      null
+    );
+  } catch {
+    return null;
+  }
+}
+
 function speak(text: string, lang: string, cb: SpeakCallbacks): void {
   // Start the visual immediately so the character reacts on tap even if speech
   // is unavailable or delayed.
@@ -56,10 +75,16 @@ function speak(text: string, lang: string, cb: SpeakCallbacks): void {
   }
   try {
     const synth = window.speechSynthesis;
-    synth.cancel(); // stop anything still playing
+    // iOS Safari can leave the engine stuck in a paused state; nudge it awake.
+    // NOTE: we deliberately do NOT call synth.cancel() here — on iOS, cancel()
+    // immediately before speak() in the same gesture swallows the new utterance.
+    if (synth.paused) synth.resume();
+
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang === "id" ? "id-ID" : "en-US";
-    u.rate = 0.85; // slow and warm for toddlers
+    const v = pickVoice(lang);
+    if (v) u.voice = v;
+    u.lang = v?.lang || (lang === "id" ? "id-ID" : "en-US");
+    u.rate = 0.9; // slow and warm for toddlers
     u.pitch = 1.15;
     u.onend = () => cb.onEnd?.();
     u.onerror = () => cb.onEnd?.();
@@ -68,5 +93,18 @@ function speak(text: string, lang: string, cb: SpeakCallbacks): void {
     endSafety();
   } catch {
     endSafety();
+  }
+}
+
+// Warm up the speech engine: browsers load voices asynchronously, and the
+// first getVoices() can be empty. Trigger loading as early as possible.
+if (typeof window !== "undefined" && "speechSynthesis" in window) {
+  try {
+    window.speechSynthesis.getVoices();
+    window.speechSynthesis.onvoiceschanged = () => {
+      window.speechSynthesis.getVoices();
+    };
+  } catch {
+    /* ignore */
   }
 }
