@@ -34,11 +34,18 @@ export default {
           "0%,100%": { transform: "translateY(0)" },
           "50%": { transform: "translateY(-10px)" },
         },
+        talk: {
+          "0%,100%": { transform: "scaleY(1) scaleX(1)" },
+          "20%": { transform: "scaleY(0.9) scaleX(1.04)" },
+          "50%": { transform: "scaleY(1.07) scaleX(0.97)" },
+          "80%": { transform: "scaleY(0.94) scaleX(1.02)" },
+        },
       },
       animation: {
         pop: "pop 0.4s ease-out",
         wiggle: "wiggle 0.4s ease-in-out",
         float: "float 3s ease-in-out infinite",
+        talk: "talk 0.32s ease-in-out infinite",
       },
     },
   },

@@ -12,6 +12,7 @@ export function MatchEngine({ lesson }: { lesson: Lesson }) {
   const { lang } = useLanguage();
   const correct = new Set(lesson.engineConfig?.correctItemIds ?? []);
   const [wrongId, setWrongId] = useState<string | null>(null);
+  const [talkingId, setTalkingId] = useState<string | null>(null);
   const [done, setDone] = useState(false);
   const didPrompt = useRef(false);
 
@@ -30,7 +31,10 @@ export function MatchEngine({ lesson }: { lesson: Lesson }) {
     if (correct.has(id)) {
       setDone(true);
       playSound(item.sound);
-      speakWord(item.voice?.[lang], t(item.label, lang), lang);
+      speakWord(item.voice?.[lang], t(item.label, lang), lang, {
+        onStart: () => setTalkingId(id),
+        onEnd: () => setTalkingId(null),
+      });
     } else {
       setWrongId(id);
       setTimeout(() => setWrongId(null), 450);
@@ -57,7 +61,7 @@ export function MatchEngine({ lesson }: { lesson: Lesson }) {
               done && !correct.has(item.id) ? "opacity-40" : ""
             }`}
           >
-            <ItemVisual item={item} lang={lang} />
+            <ItemVisual item={item} lang={lang} talking={talkingId === item.id} />
           </button>
         ))}
       </div>

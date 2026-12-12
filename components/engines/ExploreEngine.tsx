@@ -11,6 +11,7 @@ import { ItemVisual } from "@/components/ui/ItemVisual";
 export function ExploreEngine({ lesson }: { lesson: Lesson }) {
   const { lang } = useLanguage();
   const [activeId, setActiveId] = useState<string | null>(null);
+  const [talkingId, setTalkingId] = useState<string | null>(null);
   const didPrompt = useRef(false);
 
   useEffect(() => {
@@ -24,7 +25,10 @@ export function ExploreEngine({ lesson }: { lesson: Lesson }) {
     if (!item) return;
     setActiveId(id);
     playSound(item.sound);
-    speakWord(item.voice?.[lang], t(item.label, lang), lang);
+    speakWord(item.voice?.[lang], t(item.label, lang), lang, {
+      onStart: () => setTalkingId(id),
+      onEnd: () => setTalkingId((cur) => (cur === id ? null : cur)),
+    });
   };
 
   const active = lesson.items.find((i) => i.id === activeId);
@@ -53,7 +57,7 @@ export function ExploreEngine({ lesson }: { lesson: Lesson }) {
             }`}
           >
             <div className="aspect-square w-full">
-              <ItemVisual item={item} lang={lang} />
+              <ItemVisual item={item} lang={lang} talking={talkingId === item.id} />
             </div>
           </button>
         ))}

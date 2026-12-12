@@ -1,0 +1,19 @@
+{
+  "id": "animals-dino-explore",
+  "domain": "animals",
+  "engine": "explore",
+  "minAgeMonths": 24,
+  "order": 5,
+  "status": "published",
+  "title": { "en": "Dinosaurs", "id": "Dinosaurus" },
+  "prompt": { "en": "Tap the dinosaurs!", "id": "Ketuk dinosaurusnya!" },
+  "promptAudio": { "en": "animals/prompt_dino_en.mp3", "id": "animals/prompt_dino_id.mp3" },
+  "items": [
+    { "id": "tyrannosaurus", "image": "animals/tyrannosaurus.webp", "label": { "en": "T-Rex", "id": "T-Rex" }, "voice": { "en": "animals/voice/tyrannosaurus_en.mp3", "id": "animals/voice/tyrannosaurus_id.mp3" } },
+    { "id": "triceratops", "image": "animals/triceratops.webp", "label": { "en": "Triceratops", "id": "Triceratops" }, "voice": { "en": "animals/voice/triceratops_en.mp3", "id": "animals/voice/triceratops_id.mp3" } },
+    { "id": "stegosaurus", "image": "animals/stegosaurus.webp", "label": { "en": "Stegosaurus", "id": "Stegosaurus" }, "voice": { "en": "animals/voice/stegosaurus_en.mp3", "id": "animals/voice/stegosaurus_id.mp3" } },
+    { "id": "brachiosaurus", "image": "animals/brachiosaurus.webp", "label": { "en": "Brachiosaurus", "id": "Brachiosaurus" }, "voice": { "en": "animals/voice/brachiosaurus_en.mp3", "id": "animals/voice/brachiosaurus_id.mp3" } },
+    { "id": "pterodactyl", "image": "animals/pterodactyl.webp", "label": { "en": "Pterodactyl", "id": "Pterodactyl" }, "voice": { "en": "animals/voice/pterodactyl_en.mp3", "id": "animals/voice/pterodactyl_id.mp3" } },
+    { "id": "velociraptor", "image": "animals/velociraptor.webp", "label": { "en": "Velociraptor", "id": "Velociraptor" }, "voice": { "en": "animals/voice/velociraptor_en.mp3", "id": "animals/voice/velociraptor_id.mp3" } }
+  ]
+}
