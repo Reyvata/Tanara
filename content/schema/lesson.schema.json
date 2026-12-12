@@ -15,7 +15,7 @@
     "domain": {
       "type": "string",
       "description": "Learning domain this lesson belongs to.",
-      "enum": ["animals", "colors", "shapes", "numbers", "alphabet", "words"]
+      "enum": ["animals", "body", "colors", "shapes", "numbers", "alphabet", "words"]
     },
     "engine": {
       "type": "string",

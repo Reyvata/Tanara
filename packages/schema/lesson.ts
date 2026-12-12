@@ -48,7 +48,7 @@ export const Bin = z.object({
   color: z.string().regex(hex).optional(),
 });
 
-export const Domain = z.enum(["animals", "colors", "shapes", "numbers", "alphabet", "words"]);
+export const Domain = z.enum(["animals", "body", "colors", "shapes", "numbers", "alphabet", "words"]);
 export const Engine = z.enum(["explore", "match", "sort", "count", "trace", "story"]);
 
 export const EngineConfig = z.object({

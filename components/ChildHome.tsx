@@ -14,6 +14,7 @@ type DomainMeta = { id: string; order: number; icon: string; name: Record<string
 
 const DOMAIN_STYLE: Record<string, { emoji: string; from: string; to: string }> = {
   animals: { emoji: "🐾", from: "#fde68a", to: "#fca5a5" },
+  body: { emoji: "🧒", from: "#fed7aa", to: "#fbcfe8" },
   colors: { emoji: "🎨", from: "#a5f3fc", to: "#c4b5fd" },
   shapes: { emoji: "🔷", from: "#bbf7d0", to: "#93c5fd" },
   numbers: { emoji: "🔢", from: "#fecaca", to: "#fdba74" },

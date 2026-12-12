@@ -1,0 +1,20 @@
+{
+  "id": "body-parts-explore",
+  "domain": "body",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Body Parts", "id": "Bagian Tubuh" },
+  "prompt": { "en": "Tap your body parts!", "id": "Ketuk bagian tubuhmu!" },
+  "promptAudio": { "en": "body/prompt_parts_en.mp3", "id": "body/prompt_parts_id.mp3" },
+  "items": [
+    { "id": "head", "image": "body/head.webp", "label": { "en": "Head", "id": "Kepala" }, "voice": { "en": "body/voice/head_en.mp3", "id": "body/voice/head_id.mp3" } },
+    { "id": "eyes", "image": "body/eyes.webp", "label": { "en": "Eyes", "id": "Mata" }, "voice": { "en": "body/voice/eyes_en.mp3", "id": "body/voice/eyes_id.mp3" } },
+    { "id": "ears", "image": "body/ears.webp", "label": { "en": "Ears", "id": "Telinga" }, "voice": { "en": "body/voice/ears_en.mp3", "id": "body/voice/ears_id.mp3" } },
+    { "id": "nose", "image": "body/nose.webp", "label": { "en": "Nose", "id": "Hidung" }, "voice": { "en": "body/voice/nose_en.mp3", "id": "body/voice/nose_id.mp3" } },
+    { "id": "mouth", "image": "body/mouth.webp", "label": { "en": "Mouth", "id": "Mulut" }, "voice": { "en": "body/voice/mouth_en.mp3", "id": "body/voice/mouth_id.mp3" } },
+    { "id": "hands", "image": "body/hands.webp", "label": { "en": "Hands", "id": "Tangan" }, "voice": { "en": "body/voice/hands_en.mp3", "id": "body/voice/hands_id.mp3" } },
+    { "id": "feet", "image": "body/feet.webp", "label": { "en": "Feet", "id": "Kaki" }, "voice": { "en": "body/voice/feet_en.mp3", "id": "body/voice/feet_id.mp3" } }
+  ]
+}

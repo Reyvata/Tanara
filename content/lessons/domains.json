@@ -7,26 +7,32 @@
       "name": { "en": "Animals & Sounds", "id": "Hewan & Suara" }
     },
     {
-      "id": "colors",
+      "id": "body",
       "order": 1,
+      "icon": "body.webp",
+      "name": { "en": "My Body", "id": "Tubuhku" }
+    },
+    {
+      "id": "colors",
+      "order": 2,
       "icon": "colors.webp",
       "name": { "en": "Colors", "id": "Warna" }
     },
     {
       "id": "shapes",
-      "order": 2,
+      "order": 3,
       "icon": "shapes.webp",
       "name": { "en": "Shapes", "id": "Bentuk" }
     },
     {
       "id": "numbers",
-      "order": 3,
+      "order": 4,
       "icon": "numbers.webp",
       "name": { "en": "Numbers", "id": "Angka" }
     },
     {
       "id": "alphabet",
-      "order": 4,
+      "order": 5,
       "icon": "alphabet.webp",
       "name": { "en": "Alphabet", "id": "Huruf" }
     }
