@@ -52,13 +52,13 @@ body {
   }
 }
 
-/* Respect families who turn motion down. */
+/* Respect families who turn motion down — but keep the short tap-feedback
+   motions, because for a toddler they ARE the feedback. Many Android phones
+   force reduced-motion on via Battery Saver or "Remove animations", so a
+   blanket kill would silently disable the talking/pop reaction. We only calm
+   the looping ambient float here. */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  .animate-float {
+    animation: none !important;
   }
 }

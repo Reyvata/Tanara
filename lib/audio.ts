@@ -10,6 +10,19 @@ const HAS_RECORDED_AUDIO = false;
 
 export type SpeakCallbacks = { onStart?: () => void; onEnd?: () => void };
 
+// iOS Safari and Android Chrome need opposite handling around speak():
+//  - iOS: calling cancel() right before speak() swallows the new utterance.
+//  - Android: a previous utterance can get stuck, and you MUST cancel() first
+//    or the next speak() stays silent.
+function isIOS(): boolean {
+  if (typeof navigator === "undefined") return false;
+  const ua = navigator.userAgent || "";
+  const iOSDevice = /iP(hone|od|ad)/.test(ua);
+  // iPadOS 13+ reports as Mac; detect by touch support.
+  const iPadOS = /Macintosh/.test(ua) && typeof document !== "undefined" && "ontouchend" in document;
+  return iOSDevice || iPadOS;
+}
+
 /** Play a raw sound-effect file (animal sound, chime). No-op until assets exist. */
 export function playSound(src?: string): void {
   if (!HAS_RECORDED_AUDIO || !src) return;
@@ -76,9 +89,10 @@ function speak(text: string, lang: string, cb: SpeakCallbacks): void {
   try {
     const synth = window.speechSynthesis;
     // iOS Safari can leave the engine stuck in a paused state; nudge it awake.
-    // NOTE: we deliberately do NOT call synth.cancel() here — on iOS, cancel()
-    // immediately before speak() in the same gesture swallows the new utterance.
     if (synth.paused) synth.resume();
+    // Android/desktop: clear any stuck utterance so this one actually plays.
+    // iOS: skip cancel() — it would swallow this utterance in the same gesture.
+    if (!isIOS()) synth.cancel();
 
     const u = new SpeechSynthesisUtterance(text);
     const v = pickVoice(lang);
