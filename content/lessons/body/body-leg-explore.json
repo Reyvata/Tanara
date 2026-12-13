@@ -1,0 +1,17 @@
+{
+  "id": "body-leg-explore",
+  "domain": "body",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 3,
+  "status": "published",
+  "title": { "en": "Leg", "id": "Kaki" },
+  "prompt": { "en": "Tap the parts of the leg!", "id": "Ketuk bagian kaki!" },
+  "items": [
+    { "id": "foot", "image": "body/feet.webp", "label": { "en": "Foot", "id": "Telapak Kaki" } },
+    { "id": "knee", "image": "body/knee.webp", "label": { "en": "Knee", "id": "Lutut" } },
+    { "id": "ankle", "image": "body/ankle.webp", "label": { "en": "Ankle", "id": "Pergelangan Kaki" } },
+    { "id": "heel", "image": "body/heel.webp", "label": { "en": "Heel", "id": "Tumit" } },
+    { "id": "toes", "image": "body/toes.webp", "label": { "en": "Toes", "id": "Jari Kaki" } }
+  ]
+}

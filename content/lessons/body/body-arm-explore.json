@@ -1,0 +1,16 @@
+{
+  "id": "body-arm-explore",
+  "domain": "body",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 2,
+  "status": "published",
+  "title": { "en": "Arm", "id": "Lengan" },
+  "prompt": { "en": "Tap the parts of the arm!", "id": "Ketuk bagian lengan!" },
+  "items": [
+    { "id": "shoulder", "image": "body/shoulder.webp", "label": { "en": "Shoulder", "id": "Bahu" } },
+    { "id": "elbow", "image": "body/elbow.webp", "label": { "en": "Elbow", "id": "Siku" } },
+    { "id": "wrist", "image": "body/wrist.webp", "label": { "en": "Wrist", "id": "Pergelangan Tangan" } },
+    { "id": "hand", "image": "body/hands.webp", "label": { "en": "Hand", "id": "Tangan" } }
+  ]
+}

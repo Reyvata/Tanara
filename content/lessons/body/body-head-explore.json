@@ -1,0 +1,20 @@
+{
+  "id": "body-head-explore",
+  "domain": "body",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Head", "id": "Kepala" },
+  "prompt": { "en": "Tap the parts of the head!", "id": "Ketuk bagian kepala!" },
+  "items": [
+    { "id": "head", "image": "body/head.webp", "label": { "en": "Head", "id": "Kepala" } },
+    { "id": "hair", "image": "body/hair.webp", "label": { "en": "Hair", "id": "Rambut" } },
+    { "id": "eyes", "image": "body/eyes.webp", "label": { "en": "Eyes", "id": "Mata" } },
+    { "id": "nose", "image": "body/nose.webp", "label": { "en": "Nose", "id": "Hidung" } },
+    { "id": "cheeks", "image": "body/cheeks.webp", "label": { "en": "Cheeks", "id": "Pipi" } },
+    { "id": "mouth", "image": "body/mouth.webp", "label": { "en": "Mouth", "id": "Mulut" } },
+    { "id": "teeth", "image": "body/teeth.webp", "label": { "en": "Teeth", "id": "Gigi" } },
+    { "id": "ears", "image": "body/ears.webp", "label": { "en": "Ears", "id": "Telinga" } }
+  ]
+}

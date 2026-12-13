@@ -1,0 +1,16 @@
+{
+  "id": "body-hand-explore",
+  "domain": "body",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 1,
+  "status": "published",
+  "title": { "en": "Hand", "id": "Tangan" },
+  "prompt": { "en": "Tap the parts of the hand!", "id": "Ketuk bagian tangan!" },
+  "items": [
+    { "id": "hand", "image": "body/hands.webp", "label": { "en": "Hand", "id": "Tangan" } },
+    { "id": "thumb", "image": "body/thumb.webp", "label": { "en": "Thumb", "id": "Jempol" } },
+    { "id": "finger", "image": "body/finger.webp", "label": { "en": "Finger", "id": "Jari" } },
+    { "id": "palm", "image": "body/palm.webp", "label": { "en": "Palm", "id": "Telapak Tangan" } }
+  ]
+}
