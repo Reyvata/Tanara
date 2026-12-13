@@ -1,0 +1,17 @@
+{
+  "id": "body-torso-explore",
+  "domain": "body",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 4,
+  "status": "published",
+  "title": { "en": "Body", "id": "Badan" },
+  "prompt": { "en": "Tap the parts of the body!", "id": "Ketuk bagian badan!" },
+  "items": [
+    { "id": "body", "image": "body/body.webp", "label": { "en": "Body", "id": "Badan" } },
+    { "id": "neck", "image": "body/neck.webp", "label": { "en": "Neck", "id": "Leher" } },
+    { "id": "chest", "image": "body/chest.webp", "label": { "en": "Chest", "id": "Dada" } },
+    { "id": "tummy", "image": "body/tummy.webp", "label": { "en": "Tummy", "id": "Perut" } },
+    { "id": "back", "image": "body/back.webp", "label": { "en": "Back", "id": "Punggung" } }
+  ]
+}
