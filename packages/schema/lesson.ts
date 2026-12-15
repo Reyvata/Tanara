@@ -32,15 +32,21 @@ export const I18nAudio = z
     message: "i18n keys must be language codes",
   });
 
-export const Item = z.object({
-  id: z.string().regex(kebab),
-  image: z.string().regex(imageExt),
-  sound: z.string().regex(audioExt).optional(),
-  label: I18nText,
-  voice: I18nAudio.optional(),
-  color: z.string().regex(hex).optional(),
-  binId: z.string().optional(),
-});
+export const Item = z
+  .object({
+    id: z.string().regex(kebab),
+    // A visual is required, but it can be artwork, an emoji, or a color blob.
+    image: z.string().regex(imageExt).optional(),
+    emoji: z.string().min(1).max(8).optional(),
+    sound: z.string().regex(audioExt).optional(),
+    label: I18nText,
+    voice: I18nAudio.optional(),
+    color: z.string().regex(hex).optional(),
+    binId: z.string().optional(),
+  })
+  .refine((i) => !!(i.image || i.emoji || i.color), {
+    message: "item needs one of image, emoji, or color",
+  });
 
 export const Bin = z.object({
   id: z.string().regex(kebab),
@@ -48,7 +54,18 @@ export const Bin = z.object({
   color: z.string().regex(hex).optional(),
 });
 
-export const Domain = z.enum(["animals", "body", "colors", "shapes", "numbers", "alphabet", "words"]);
+export const Domain = z.enum([
+  "animals",
+  "body",
+  "fruits",
+  "home",
+  "sports",
+  "colors",
+  "shapes",
+  "numbers",
+  "alphabet",
+  "words",
+]);
 export const Engine = z.enum(["explore", "match", "sort", "count", "trace", "story"]);
 
 export const EngineConfig = z.object({

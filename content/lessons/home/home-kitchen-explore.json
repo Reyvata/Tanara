@@ -1,0 +1,20 @@
+{
+  "id": "home-kitchen-explore",
+  "domain": "home",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 1,
+  "status": "published",
+  "title": { "en": "Kitchen", "id": "Dapur" },
+  "prompt": { "en": "Tap the things in the kitchen!", "id": "Ketuk benda di dapur!" },
+  "items": [
+    { "id": "plate", "emoji": "🍽️", "label": { "en": "Plate", "id": "Piring" } },
+    { "id": "spoon", "emoji": "🥄", "label": { "en": "Spoon", "id": "Sendok" } },
+    { "id": "fork", "emoji": "🍴", "label": { "en": "Fork", "id": "Garpu" } },
+    { "id": "cup", "emoji": "🥤", "label": { "en": "Cup", "id": "Gelas" } },
+    { "id": "pot", "emoji": "🍲", "label": { "en": "Pot", "id": "Panci" } },
+    { "id": "knife", "emoji": "🔪", "label": { "en": "Knife", "id": "Pisau" } },
+    { "id": "pan", "emoji": "🍳", "label": { "en": "Pan", "id": "Wajan" } },
+    { "id": "bowl", "emoji": "🥣", "label": { "en": "Bowl", "id": "Mangkuk" } }
+  ]
+}

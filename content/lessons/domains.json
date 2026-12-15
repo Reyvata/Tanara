@@ -35,6 +35,24 @@
       "order": 5,
       "icon": "alphabet.webp",
       "name": { "en": "Alphabet", "id": "Huruf" }
+    },
+    {
+      "id": "fruits",
+      "order": 6,
+      "icon": "fruits.webp",
+      "name": { "en": "Fruits", "id": "Buah" }
+    },
+    {
+      "id": "home",
+      "order": 7,
+      "icon": "home.webp",
+      "name": { "en": "At Home", "id": "Di Rumah" }
+    },
+    {
+      "id": "sports",
+      "order": 8,
+      "icon": "sports.webp",
+      "name": { "en": "Sports", "id": "Olahraga" }
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "home-bedroom-explore",
+  "domain": "home",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 2,
+  "status": "published",
+  "title": { "en": "Bedroom", "id": "Kamar Tidur" },
+  "prompt": { "en": "Tap the things in the bedroom!", "id": "Ketuk benda di kamar!" },
+  "items": [
+    { "id": "bed", "emoji": "🛏️", "label": { "en": "Bed", "id": "Tempat Tidur" } },
+    { "id": "pillow", "emoji": "🛌", "label": { "en": "Pillow", "id": "Bantal" } },
+    { "id": "lamp", "emoji": "💡", "label": { "en": "Lamp", "id": "Lampu" } },
+    { "id": "clock", "emoji": "⏰", "label": { "en": "Clock", "id": "Jam" } },
+    { "id": "chair", "emoji": "🪑", "label": { "en": "Chair", "id": "Kursi" } },
+    { "id": "window", "emoji": "🪟", "label": { "en": "Window", "id": "Jendela" } },
+    { "id": "teddy", "emoji": "🧸", "label": { "en": "Teddy Bear", "id": "Boneka" } }
+  ]
+}

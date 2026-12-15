@@ -1,0 +1,18 @@
+{
+  "id": "home-garden-explore",
+  "domain": "home",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Garden", "id": "Kebun" },
+  "prompt": { "en": "Tap the things in the garden!", "id": "Ketuk benda di kebun!" },
+  "items": [
+    { "id": "flower", "emoji": "🌸", "label": { "en": "Flower", "id": "Bunga" } },
+    { "id": "tree", "emoji": "🌳", "label": { "en": "Tree", "id": "Pohon" } },
+    { "id": "plant", "emoji": "🌱", "label": { "en": "Plant", "id": "Tanaman" } },
+    { "id": "leaf", "emoji": "🍃", "label": { "en": "Leaf", "id": "Daun" } },
+    { "id": "bucket", "emoji": "🪣", "label": { "en": "Bucket", "id": "Ember" } },
+    { "id": "sun", "emoji": "☀️", "label": { "en": "Sun", "id": "Matahari" } }
+  ]
+}

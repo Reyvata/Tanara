@@ -7,9 +7,11 @@ import { t } from "@/lib/i18n";
 
 const ASSET_BASE = process.env.NEXT_PUBLIC_ASSET_BASE || "/assets/";
 
-// Renders a single lesson item:
-//  - colors domain  -> glossy gradient blob (crisper than any image)
-//  - everything else -> the real artwork; if it 404s, fall back to emoji/letter
+// Renders a single lesson item, in priority order:
+//  - colors domain      -> glossy gradient blob (crisper than any image)
+//  - artwork (item.image) -> the real sticker; if it 404s, fall back to emoji
+//  - emoji (item.emoji)  -> friendly interim visual, no network needed
+//  - otherwise           -> emoji guessed from the id/label
 export function ItemVisual({
   item,
   lang,
@@ -37,7 +39,7 @@ export function ItemVisual({
     );
   }
 
-  if (!imgFailed) {
+  if (item.image && !imgFailed) {
     return (
       // eslint-disable-next-line @next/next/no-img-element
       <img
@@ -56,7 +58,7 @@ export function ItemVisual({
       className={`flex h-full w-full items-center justify-center ${dim} ${motion}`}
       aria-label={label}
     >
-      <span>{emojiFor(item.id, label)}</span>
+      <span>{item.emoji ?? emojiFor(item.id, label)}</span>
     </div>
   );
 }
