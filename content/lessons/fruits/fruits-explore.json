@@ -8,9 +8,9 @@
   "title": { "en": "Fruits", "id": "Buah" },
   "prompt": { "en": "Tap the fruits!", "id": "Ketuk buahnya!" },
   "items": [
-    { "id": "apple", "emoji": "🍎", "label": { "en": "Apple", "id": "Apel" } },
-    { "id": "banana", "emoji": "🍌", "label": { "en": "Banana", "id": "Pisang" } },
-    { "id": "orange", "emoji": "🍊", "label": { "en": "Orange", "id": "Jeruk" } },
+    { "id": "apple", "image": "fruits/apple.webp", "emoji": "🍎", "label": { "en": "Apple", "id": "Apel" } },
+    { "id": "banana", "image": "fruits/banana.webp", "emoji": "🍌", "label": { "en": "Banana", "id": "Pisang" } },
+    { "id": "orange", "image": "fruits/orange.webp", "emoji": "🍊", "label": { "en": "Orange", "id": "Jeruk" } },
     { "id": "mango", "emoji": "🥭", "label": { "en": "Mango", "id": "Mangga" } },
     { "id": "strawberry", "emoji": "🍓", "label": { "en": "Strawberry", "id": "Stroberi" } },
     { "id": "watermelon", "emoji": "🍉", "label": { "en": "Watermelon", "id": "Semangka" } },
