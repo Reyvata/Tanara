@@ -1,0 +1,19 @@
+{
+  "id": "sports-equipment-explore",
+  "domain": "sports",
+  "engine": "explore",
+  "minAgeMonths": 24,
+  "order": 1,
+  "status": "published",
+  "title": { "en": "Sport Equipment", "id": "Peralatan Olahraga" },
+  "prompt": { "en": "Tap the sport equipment!", "id": "Ketuk peralatan olahraga!" },
+  "items": [
+    { "id": "soccer-ball", "emoji": "⚽", "label": { "en": "Ball", "id": "Bola" } },
+    { "id": "basketball", "emoji": "🏀", "label": { "en": "Basketball", "id": "Bola Basket" } },
+    { "id": "tennis", "emoji": "🎾", "label": { "en": "Tennis Ball", "id": "Bola Tenis" } },
+    { "id": "badminton", "emoji": "🏸", "label": { "en": "Badminton", "id": "Bulu Tangkis" } },
+    { "id": "bicycle", "emoji": "🚲", "label": { "en": "Bicycle", "id": "Sepeda" } },
+    { "id": "boxing-glove", "emoji": "🥊", "label": { "en": "Boxing Glove", "id": "Sarung Tinju" } },
+    { "id": "goal", "emoji": "🥅", "label": { "en": "Goal", "id": "Gawang" } }
+  ]
+}

@@ -19,6 +19,9 @@ const DOMAIN_STYLE: Record<string, { emoji: string; from: string; to: string }> 
   shapes: { emoji: "🔷", from: "#bbf7d0", to: "#93c5fd" },
   numbers: { emoji: "🔢", from: "#fecaca", to: "#fdba74" },
   alphabet: { emoji: "🔤", from: "#ddd6fe", to: "#f5d0fe" },
+  fruits: { emoji: "🍎", from: "#fecdd3", to: "#fde68a" },
+  home: { emoji: "🏠", from: "#bae6fd", to: "#bbf7d0" },
+  sports: { emoji: "⚽", from: "#bfdbfe", to: "#fca5a5" },
 };
 
 export function ChildHome({

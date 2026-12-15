@@ -1,0 +1,20 @@
+{
+  "id": "fruits-explore",
+  "domain": "fruits",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Fruits", "id": "Buah" },
+  "prompt": { "en": "Tap the fruits!", "id": "Ketuk buahnya!" },
+  "items": [
+    { "id": "apple", "emoji": "🍎", "label": { "en": "Apple", "id": "Apel" } },
+    { "id": "banana", "emoji": "🍌", "label": { "en": "Banana", "id": "Pisang" } },
+    { "id": "orange", "emoji": "🍊", "label": { "en": "Orange", "id": "Jeruk" } },
+    { "id": "mango", "emoji": "🥭", "label": { "en": "Mango", "id": "Mangga" } },
+    { "id": "strawberry", "emoji": "🍓", "label": { "en": "Strawberry", "id": "Stroberi" } },
+    { "id": "watermelon", "emoji": "🍉", "label": { "en": "Watermelon", "id": "Semangka" } },
+    { "id": "grapes", "emoji": "🍇", "label": { "en": "Grapes", "id": "Anggur" } },
+    { "id": "pineapple", "emoji": "🍍", "label": { "en": "Pineapple", "id": "Nanas" } }
+  ]
+}

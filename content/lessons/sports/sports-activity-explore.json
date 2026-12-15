@@ -1,0 +1,18 @@
+{
+  "id": "sports-activity-explore",
+  "domain": "sports",
+  "engine": "explore",
+  "minAgeMonths": 24,
+  "order": 0,
+  "status": "published",
+  "title": { "en": "Sport Activities", "id": "Aktivitas Olahraga" },
+  "prompt": { "en": "Tap the sport activities!", "id": "Ketuk aktivitas olahraga!" },
+  "items": [
+    { "id": "running", "emoji": "🏃", "label": { "en": "Running", "id": "Lari" } },
+    { "id": "swimming", "emoji": "🏊", "label": { "en": "Swimming", "id": "Renang" } },
+    { "id": "cycling", "emoji": "🚴", "label": { "en": "Cycling", "id": "Bersepeda" } },
+    { "id": "dancing", "emoji": "💃", "label": { "en": "Dancing", "id": "Menari" } },
+    { "id": "gymnastics", "emoji": "🤸", "label": { "en": "Gymnastics", "id": "Senam" } },
+    { "id": "climbing", "emoji": "🧗", "label": { "en": "Climbing", "id": "Memanjat" } }
+  ]
+}

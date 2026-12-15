@@ -1,0 +1,19 @@
+{
+  "id": "home-bathroom-explore",
+  "domain": "home",
+  "engine": "explore",
+  "minAgeMonths": 18,
+  "order": 3,
+  "status": "published",
+  "title": { "en": "Bathroom", "id": "Kamar Mandi" },
+  "prompt": { "en": "Tap the things in the bathroom!", "id": "Ketuk benda di kamar mandi!" },
+  "items": [
+    { "id": "toothbrush", "emoji": "🪥", "label": { "en": "Toothbrush", "id": "Sikat Gigi" } },
+    { "id": "soap", "emoji": "🧼", "label": { "en": "Soap", "id": "Sabun" } },
+    { "id": "bathtub", "emoji": "🛁", "label": { "en": "Bathtub", "id": "Bak Mandi" } },
+    { "id": "shower", "emoji": "🚿", "label": { "en": "Shower", "id": "Pancuran" } },
+    { "id": "toilet", "emoji": "🚽", "label": { "en": "Toilet", "id": "Toilet" } },
+    { "id": "mirror", "emoji": "🪞", "label": { "en": "Mirror", "id": "Cermin" } },
+    { "id": "bucket", "emoji": "🪣", "label": { "en": "Dipper", "id": "Gayung" } }
+  ]
+}

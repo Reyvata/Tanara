@@ -15,7 +15,7 @@
     "domain": {
       "type": "string",
       "description": "Learning domain this lesson belongs to.",
-      "enum": ["animals", "body", "colors", "shapes", "numbers", "alphabet", "words"]
+      "enum": ["animals", "body", "fruits", "home", "sports", "colors", "shapes", "numbers", "alphabet", "words"]
     },
     "engine": {
       "type": "string",
@@ -131,7 +131,12 @@
     "item": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "image", "label"],
+      "required": ["id", "label"],
+      "anyOf": [
+        { "required": ["image"] },
+        { "required": ["emoji"] },
+        { "required": ["color"] }
+      ],
       "properties": {
         "id": {
           "type": "string",
@@ -142,6 +147,12 @@
           "type": "string",
           "description": "Asset path, relative to the content pack. Prefer WebP.",
           "pattern": "\\.(webp|png|svg)$"
+        },
+        "emoji": {
+          "type": "string",
+          "description": "Emoji shown when there is no artwork yet. A friendly interim visual.",
+          "minLength": 1,
+          "maxLength": 8
         },
         "sound": {
           "type": "string",
