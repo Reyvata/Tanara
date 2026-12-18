@@ -12,9 +12,9 @@
     { "id": "banana", "image": "fruits/banana.webp", "emoji": "🍌", "label": { "en": "Banana", "id": "Pisang" } },
     { "id": "orange", "image": "fruits/orange.webp", "emoji": "🍊", "label": { "en": "Orange", "id": "Jeruk" } },
     { "id": "mango", "image": "fruits/mango.webp", "emoji": "🥭", "label": { "en": "Mango", "id": "Mangga" } },
-    { "id": "strawberry", "emoji": "🍓", "label": { "en": "Strawberry", "id": "Stroberi" } },
-    { "id": "watermelon", "emoji": "🍉", "label": { "en": "Watermelon", "id": "Semangka" } },
-    { "id": "grapes", "emoji": "🍇", "label": { "en": "Grapes", "id": "Anggur" } },
-    { "id": "pineapple", "emoji": "🍍", "label": { "en": "Pineapple", "id": "Nanas" } }
+    { "id": "strawberry", "image": "fruits/strawberry.webp", "emoji": "🍓", "label": { "en": "Strawberry", "id": "Stroberi" } },
+    { "id": "watermelon", "image": "fruits/watermelon.webp", "emoji": "🍉", "label": { "en": "Watermelon", "id": "Semangka" } },
+    { "id": "grapes", "image": "fruits/grapes.webp", "emoji": "🍇", "label": { "en": "Grapes", "id": "Anggur" } },
+    { "id": "pineapple", "image": "fruits/pineapple.webp", "emoji": "🍍", "label": { "en": "Pineapple", "id": "Nanas" } }
   ]
 }
