@@ -62,3 +62,103 @@ body {
     animation: none !important;
   }
 }
+
+/* ---- Printable coloring / reference sheets ---- */
+.print-sheet {
+  display: none;
+}
+.print-sheet .pimg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.print-sheet .pcell svg {
+  width: 100%;
+  height: 100%;
+}
+.print-sheet .pemoji {
+  font-size: 72px;
+  line-height: 1;
+}
+.print-sheet .pgray {
+  filter: grayscale(1) contrast(0.9) opacity(0.5);
+}
+.print-sheet .pblob {
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+}
+.print-sheet .pline {
+  background: #fff;
+  border: 3px solid #3f3a36;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+  }
+  body * {
+    visibility: hidden !important;
+  }
+  .print-sheet,
+  .print-sheet * {
+    visibility: visible !important;
+  }
+  .print-sheet {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+  .print-title {
+    margin: 0 0 14px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #000;
+  }
+  .pgrid {
+    display: grid;
+    gap: 14px;
+  }
+  .pgrid-one {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pgrid-two {
+    grid-template-columns: 1fr;
+  }
+  .pcard {
+    break-inside: avoid;
+    border: 2px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 10px;
+    text-align: center;
+  }
+  .prow {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+  }
+  .pcell {
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    max-width: 48%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .pgrid-one .pcell {
+    max-width: 100%;
+  }
+  .plabel {
+    margin-top: 6px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+  }
+  @page {
+    margin: 12mm;
+  }
+}
