@@ -74,16 +74,20 @@ export function PrintDialog({ lesson, onClose }: { lesson: Lesson; onClose: () =
   }
 
   function colorCell(it: Item, svg?: string | null): string {
+    if (it.color) return `<div class="pblob" style="background:${it.color}"></div>`;
     if (svg) return svg;
     if (it.image) return `<img class="pimg" src="${ASSET_BASE + it.image}" alt=""/>`;
-    if (it.color) return `<div class="pblob" style="background:${it.color}"></div>`;
     return `<span class="pemoji">${it.emoji ?? ""}</span>`;
   }
   function lineCell(it: Item, svg?: string | null): string {
-    if (svg) return toLineArt(svg);
-    if (it.image) return `<img class="pimg pgray" src="${ASSET_BASE + it.image}" alt=""/>`;
+    // Pure line art, no color fill: SVG stickers are stripped to their outline;
+    // raster stickers use a pre-generated black-line PNG; color blobs become an
+    // empty outlined circle.
     if (it.color) return `<div class="pblob pline"></div>`;
-    return `<span class="pemoji pgray">${it.emoji ?? ""}</span>`;
+    if (svg) return toLineArt(svg);
+    if (it.image)
+      return `<img class="pimg" src="${ASSET_BASE + it.image.replace(/\.(webp|png)$/, ".line.png")}" alt=""/>`;
+    return `<span class="pemoji">${it.emoji ?? ""}</span>`;
   }
 
   async function doPrint() {
