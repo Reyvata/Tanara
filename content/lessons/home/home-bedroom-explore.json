@@ -8,12 +8,12 @@
   "title": { "en": "Bedroom", "id": "Kamar Tidur" },
   "prompt": { "en": "Tap the things in the bedroom!", "id": "Ketuk benda di kamar!" },
   "items": [
-    { "id": "bed", "emoji": "🛏️", "label": { "en": "Bed", "id": "Tempat Tidur" } },
-    { "id": "pillow", "emoji": "🛌", "label": { "en": "Pillow", "id": "Bantal" } },
-    { "id": "lamp", "emoji": "💡", "label": { "en": "Lamp", "id": "Lampu" } },
-    { "id": "clock", "emoji": "⏰", "label": { "en": "Clock", "id": "Jam" } },
-    { "id": "chair", "emoji": "🪑", "label": { "en": "Chair", "id": "Kursi" } },
-    { "id": "window", "emoji": "🪟", "label": { "en": "Window", "id": "Jendela" } },
-    { "id": "teddy", "emoji": "🧸", "label": { "en": "Teddy Bear", "id": "Boneka" } }
+    { "id": "bed", "image": "home/bed.svg", "emoji": "🛏️", "label": { "en": "Bed", "id": "Tempat Tidur" } },
+    { "id": "pillow", "image": "home/pillow.svg", "emoji": "🛌", "label": { "en": "Pillow", "id": "Bantal" } },
+    { "id": "lamp", "image": "home/lamp.svg", "emoji": "💡", "label": { "en": "Lamp", "id": "Lampu" } },
+    { "id": "clock", "image": "home/clock.svg", "emoji": "⏰", "label": { "en": "Clock", "id": "Jam" } },
+    { "id": "chair", "image": "home/chair.svg", "emoji": "🪑", "label": { "en": "Chair", "id": "Kursi" } },
+    { "id": "window", "image": "home/window.svg", "emoji": "🪟", "label": { "en": "Window", "id": "Jendela" } },
+    { "id": "teddy", "image": "home/teddy.svg", "emoji": "🧸", "label": { "en": "Teddy Bear", "id": "Boneka" } }
   ]
 }

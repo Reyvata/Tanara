@@ -8,11 +8,11 @@
   "title": { "en": "Garden", "id": "Kebun" },
   "prompt": { "en": "Tap the things in the garden!", "id": "Ketuk benda di kebun!" },
   "items": [
-    { "id": "flower", "emoji": "🌸", "label": { "en": "Flower", "id": "Bunga" } },
-    { "id": "tree", "emoji": "🌳", "label": { "en": "Tree", "id": "Pohon" } },
-    { "id": "plant", "emoji": "🌱", "label": { "en": "Plant", "id": "Tanaman" } },
-    { "id": "leaf", "emoji": "🍃", "label": { "en": "Leaf", "id": "Daun" } },
-    { "id": "bucket", "emoji": "🪣", "label": { "en": "Bucket", "id": "Ember" } },
-    { "id": "sun", "emoji": "☀️", "label": { "en": "Sun", "id": "Matahari" } }
+    { "id": "flower", "image": "home/flower.svg", "emoji": "🌸", "label": { "en": "Flower", "id": "Bunga" } },
+    { "id": "tree", "image": "home/tree.svg", "emoji": "🌳", "label": { "en": "Tree", "id": "Pohon" } },
+    { "id": "plant", "image": "home/plant.svg", "emoji": "🌱", "label": { "en": "Plant", "id": "Tanaman" } },
+    { "id": "leaf", "image": "home/leaf.svg", "emoji": "🍃", "label": { "en": "Leaf", "id": "Daun" } },
+    { "id": "bucket", "image": "home/bucket.svg", "emoji": "🪣", "label": { "en": "Bucket", "id": "Ember" } },
+    { "id": "sun", "image": "home/sun.svg", "emoji": "☀️", "label": { "en": "Sun", "id": "Matahari" } }
   ]
 }
