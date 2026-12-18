@@ -11,7 +11,7 @@
     { "id": "apple", "image": "fruits/apple.webp", "emoji": "🍎", "label": { "en": "Apple", "id": "Apel" } },
     { "id": "banana", "image": "fruits/banana.webp", "emoji": "🍌", "label": { "en": "Banana", "id": "Pisang" } },
     { "id": "orange", "image": "fruits/orange.webp", "emoji": "🍊", "label": { "en": "Orange", "id": "Jeruk" } },
-    { "id": "mango", "emoji": "🥭", "label": { "en": "Mango", "id": "Mangga" } },
+    { "id": "mango", "image": "fruits/mango.webp", "emoji": "🥭", "label": { "en": "Mango", "id": "Mangga" } },
     { "id": "strawberry", "emoji": "🍓", "label": { "en": "Strawberry", "id": "Stroberi" } },
     { "id": "watermelon", "emoji": "🍉", "label": { "en": "Watermelon", "id": "Semangka" } },
     { "id": "grapes", "emoji": "🍇", "label": { "en": "Grapes", "id": "Anggur" } },
