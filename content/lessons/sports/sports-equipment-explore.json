@@ -8,12 +8,12 @@
   "title": { "en": "Sport Equipment", "id": "Peralatan Olahraga" },
   "prompt": { "en": "Tap the sport equipment!", "id": "Ketuk peralatan olahraga!" },
   "items": [
-    { "id": "soccer-ball", "emoji": "⚽", "label": { "en": "Ball", "id": "Bola" } },
-    { "id": "basketball", "emoji": "🏀", "label": { "en": "Basketball", "id": "Bola Basket" } },
-    { "id": "tennis", "emoji": "🎾", "label": { "en": "Tennis Ball", "id": "Bola Tenis" } },
-    { "id": "badminton", "emoji": "🏸", "label": { "en": "Badminton", "id": "Bulu Tangkis" } },
-    { "id": "bicycle", "emoji": "🚲", "label": { "en": "Bicycle", "id": "Sepeda" } },
-    { "id": "boxing-glove", "emoji": "🥊", "label": { "en": "Boxing Glove", "id": "Sarung Tinju" } },
-    { "id": "goal", "emoji": "🥅", "label": { "en": "Goal", "id": "Gawang" } }
+    { "id": "soccer-ball", "image": "sports/soccer-ball.svg", "emoji": "⚽", "label": { "en": "Ball", "id": "Bola" } },
+    { "id": "basketball", "image": "sports/basketball.svg", "emoji": "🏀", "label": { "en": "Basketball", "id": "Bola Basket" } },
+    { "id": "tennis", "image": "sports/tennis.svg", "emoji": "🎾", "label": { "en": "Tennis Ball", "id": "Bola Tenis" } },
+    { "id": "badminton", "image": "sports/badminton.svg", "emoji": "🏸", "label": { "en": "Badminton", "id": "Bulu Tangkis" } },
+    { "id": "bicycle", "image": "sports/bicycle.svg", "emoji": "🚲", "label": { "en": "Bicycle", "id": "Sepeda" } },
+    { "id": "boxing-glove", "image": "sports/boxing-glove.svg", "emoji": "🥊", "label": { "en": "Boxing Glove", "id": "Sarung Tinju" } },
+    { "id": "goal", "image": "sports/goal.svg", "emoji": "🥅", "label": { "en": "Goal", "id": "Gawang" } }
   ]
 }

@@ -8,13 +8,13 @@
   "title": { "en": "Kitchen", "id": "Dapur" },
   "prompt": { "en": "Tap the things in the kitchen!", "id": "Ketuk benda di dapur!" },
   "items": [
-    { "id": "plate", "emoji": "🍽️", "label": { "en": "Plate", "id": "Piring" } },
-    { "id": "spoon", "emoji": "🥄", "label": { "en": "Spoon", "id": "Sendok" } },
-    { "id": "fork", "emoji": "🍴", "label": { "en": "Fork", "id": "Garpu" } },
-    { "id": "cup", "emoji": "🥤", "label": { "en": "Cup", "id": "Gelas" } },
-    { "id": "pot", "emoji": "🍲", "label": { "en": "Pot", "id": "Panci" } },
-    { "id": "knife", "emoji": "🔪", "label": { "en": "Knife", "id": "Pisau" } },
-    { "id": "pan", "emoji": "🍳", "label": { "en": "Pan", "id": "Wajan" } },
-    { "id": "bowl", "emoji": "🥣", "label": { "en": "Bowl", "id": "Mangkuk" } }
+    { "id": "plate", "image": "home/plate.svg", "emoji": "🍽️", "label": { "en": "Plate", "id": "Piring" } },
+    { "id": "spoon", "image": "home/spoon.svg", "emoji": "🥄", "label": { "en": "Spoon", "id": "Sendok" } },
+    { "id": "fork", "image": "home/fork.svg", "emoji": "🍴", "label": { "en": "Fork", "id": "Garpu" } },
+    { "id": "cup", "image": "home/cup.svg", "emoji": "🥤", "label": { "en": "Cup", "id": "Gelas" } },
+    { "id": "pot", "image": "home/pot.svg", "emoji": "🍲", "label": { "en": "Pot", "id": "Panci" } },
+    { "id": "knife", "image": "home/knife.svg", "emoji": "🔪", "label": { "en": "Knife", "id": "Pisau" } },
+    { "id": "pan", "image": "home/pan.svg", "emoji": "🍳", "label": { "en": "Pan", "id": "Wajan" } },
+    { "id": "bowl", "image": "home/bowl.svg", "emoji": "🥣", "label": { "en": "Bowl", "id": "Mangkuk" } }
   ]
 }
