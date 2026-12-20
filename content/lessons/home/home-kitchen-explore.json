@@ -5,16 +5,86 @@
   "minAgeMonths": 18,
   "order": 1,
   "status": "published",
-  "title": { "en": "Kitchen", "id": "Dapur" },
-  "prompt": { "en": "Tap the things in the kitchen!", "id": "Ketuk benda di dapur!" },
+  "title": {
+    "en": "Kitchen",
+    "id": "Dapur"
+  },
+  "prompt": {
+    "en": "Tap the things in the kitchen!",
+    "id": "Ketuk benda di dapur!"
+  },
   "items": [
-    { "id": "plate", "image": "home/plate.svg", "emoji": "🍽️", "label": { "en": "Plate", "id": "Piring" } },
-    { "id": "spoon", "image": "home/spoon.svg", "emoji": "🥄", "label": { "en": "Spoon", "id": "Sendok" } },
-    { "id": "fork", "image": "home/fork.svg", "emoji": "🍴", "label": { "en": "Fork", "id": "Garpu" } },
-    { "id": "cup", "image": "home/cup.svg", "emoji": "🥤", "label": { "en": "Cup", "id": "Gelas" } },
-    { "id": "pot", "image": "home/pot.svg", "emoji": "🍲", "label": { "en": "Pot", "id": "Panci" } },
-    { "id": "knife", "image": "home/knife.svg", "emoji": "🔪", "label": { "en": "Knife", "id": "Pisau" } },
-    { "id": "pan", "image": "home/pan.svg", "emoji": "🍳", "label": { "en": "Pan", "id": "Wajan" } },
-    { "id": "bowl", "image": "home/bowl.svg", "emoji": "🥣", "label": { "en": "Bowl", "id": "Mangkuk" } }
+    {
+      "id": "plate",
+      "image": "home/plate.svg",
+      "emoji": "🍽️",
+      "label": {
+        "en": "Plate",
+        "id": "Piring"
+      }
+    },
+    {
+      "id": "spoon",
+      "image": "home/spoon.svg",
+      "emoji": "🥄",
+      "label": {
+        "en": "Spoon",
+        "id": "Sendok"
+      }
+    },
+    {
+      "id": "fork",
+      "image": "home/fork.svg",
+      "emoji": "🍴",
+      "label": {
+        "en": "Fork",
+        "id": "Garpu"
+      }
+    },
+    {
+      "id": "cup",
+      "image": "home/cup.svg",
+      "emoji": "🥤",
+      "label": {
+        "en": "Cup",
+        "id": "Gelas"
+      }
+    },
+    {
+      "id": "pot",
+      "image": "home/pot.svg",
+      "emoji": "🍲",
+      "label": {
+        "en": "Pot",
+        "id": "Panci"
+      }
+    },
+    {
+      "id": "knife",
+      "image": "home/knife.svg",
+      "emoji": "🔪",
+      "label": {
+        "en": "Knife",
+        "id": "Pisau"
+      }
+    },
+    {
+      "id": "pan",
+      "image": "home/pan.svg",
+      "emoji": "🍳",
+      "label": {
+        "en": "Pan",
+        "id": "Wajan"
+      }
+    },
+    {
+      "id": "bowl",
+      "image": "home/bowl.webp",
+      "emoji": "🥣",
+      "label": {
+        "en": "Bowl",
+        "id": "Mangkuk"
+      }
+    }
   ]
 }
