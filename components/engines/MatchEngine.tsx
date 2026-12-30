@@ -6,10 +6,12 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { t } from "@/lib/i18n";
 import { playSound, speakWord } from "@/lib/audio";
 import { ItemVisual } from "@/components/ui/ItemVisual";
+import { useToddlerTap } from "@/lib/touch";
 
 // "Find the ___". A wrong tap just wiggles and re-asks — never a penalty.
 export function MatchEngine({ lesson }: { lesson: Lesson }) {
   const { lang } = useLanguage();
+  const tapProps = useToddlerTap();
   const correct = new Set(lesson.engineConfig?.correctItemIds ?? []);
   const [wrongId, setWrongId] = useState<string | null>(null);
   const [talkingId, setTalkingId] = useState<string | null>(null);
@@ -54,7 +56,7 @@ export function MatchEngine({ lesson }: { lesson: Lesson }) {
         {lesson.items.map((item) => (
           <button
             key={item.id}
-            onClick={() => tap(item.id)}
+            {...tapProps(item.id, () => tap(item.id))}
             className={`card card-press h-32 w-32 p-3 sm:h-40 sm:w-40 ${
               wrongId === item.id ? "animate-wiggle" : ""
             } ${done && correct.has(item.id) ? "animate-pop ring-4 ring-tanara-grass" : ""} ${

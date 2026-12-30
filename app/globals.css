@@ -15,6 +15,7 @@ body {
   font-family: var(--font-fredoka);
   color: #334155;
   -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none; /* no "save image" menu on a toddler's long press */
   overscroll-behavior: none;
   touch-action: manipulation; /* kill double-tap zoom for little fingers */
   user-select: none;
@@ -33,6 +34,14 @@ body {
   }
   .card-press {
     @apply transition-transform duration-150 active:scale-95;
+  }
+  /* Little fingers: the picture is never the target and never starts a drag,
+     so the whole card stays one big, forgiving tap area. */
+  .card img,
+  .card svg {
+    pointer-events: none;
+    -webkit-user-drag: none;
+    user-select: none;
   }
   /* glossy color blob for the colors domain */
   .blob {

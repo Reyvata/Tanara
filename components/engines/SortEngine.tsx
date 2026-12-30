@@ -6,10 +6,12 @@ import { useLanguage } from "@/components/LanguageProvider";
 import { t } from "@/lib/i18n";
 import { speakWord } from "@/lib/audio";
 import { ItemVisual } from "@/components/ui/ItemVisual";
+import { useToddlerTap } from "@/lib/touch";
 
 // Tap-to-pick, tap-a-basket-to-drop. More forgiving for toddlers than drag.
 export function SortEngine({ lesson }: { lesson: Lesson }) {
   const { lang } = useLanguage();
+  const tapProps = useToddlerTap();
   const bins = lesson.engineConfig?.bins ?? [];
   const [remaining, setRemaining] = useState(lesson.items);
   const [picked, setPicked] = useState<string | null>(null);
@@ -52,7 +54,7 @@ export function SortEngine({ lesson }: { lesson: Lesson }) {
         {remaining.map((item) => (
           <button
             key={item.id}
-            onClick={() => setPicked(item.id)}
+            {...tapProps(`item:${item.id}`, () => setPicked(item.id))}
             className={`card card-press h-24 w-24 p-2 ${
               picked === item.id ? "animate-float ring-4 ring-tanara-sun" : ""
             }`}
@@ -67,7 +69,7 @@ export function SortEngine({ lesson }: { lesson: Lesson }) {
         {bins.map((bin) => (
           <button
             key={bin.id}
-            onClick={() => dropInto(bin.id)}
+            {...tapProps(`bin:${bin.id}`, () => dropInto(bin.id))}
             className={`flex h-28 w-28 flex-col items-center justify-center rounded-toddler border-4 text-white shadow-inner ${
               wrongBin === bin.id ? "animate-wiggle" : ""
             }`}

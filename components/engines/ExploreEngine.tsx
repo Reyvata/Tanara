@@ -7,10 +7,12 @@ import { t } from "@/lib/i18n";
 import { playSound, speakWord } from "@/lib/audio";
 import { getImageColor, readableHex, DEFAULT_TEXT_COLOR } from "@/lib/color";
 import { ItemVisual } from "@/components/ui/ItemVisual";
+import { useToddlerTap } from "@/lib/touch";
 
 // Tap-to-reveal. No scores, no fail state — every tap is a happy "yes".
 export function ExploreEngine({ lesson }: { lesson: Lesson }) {
   const { lang } = useLanguage();
+  const tapProps = useToddlerTap();
   const [activeId, setActiveId] = useState<string | null>(null);
   const [talkingId, setTalkingId] = useState<string | null>(null);
   const [labelColor, setLabelColor] = useState<string>(DEFAULT_TEXT_COLOR);
@@ -63,7 +65,7 @@ export function ExploreEngine({ lesson }: { lesson: Lesson }) {
         {lesson.items.map((item) => (
           <button
             key={item.id}
-            onClick={() => tap(item.id)}
+            {...tapProps(item.id, () => tap(item.id))}
             className={`card card-press flex items-center justify-center p-3 ${
               activeId === item.id ? "animate-pop ring-4 ring-tanara-sun" : ""
             }`}
